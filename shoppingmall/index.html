@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    
+
+    <style>
+        body{font-family: "Viner Hand ITC"; margin: 0; padding: 0; background-color: whitesmoke;}
+        ul,li,ol{margin: 0; padding: 0; list-style-type: none;}
+
+        
+        
+        .a:hover{cursor:pointer; box-shadow: 8px 8px 8px 8px rgba(0, 0, 0, 0.2);  transition: 0.3s;}
+        .b:hover{text-shadow: 5px 5px 5px rgb(112, 110, 110); }
+        .c:active{transform: scale(0.8); transition: 0.1s;}
+        .soldout:hover{content: url(img/section/soldout.jpg) ; width: 260px; height: 330px;  }
+
+        .text:hover{text-shadow: 10px 10px 10px rgb(255, 255, 255); transform: scale(1.2); }
+        .text:active{transform: scale(0.8); transition: 0.1s;}
+        
+
+        a{color:black; text-decoration: none;}
+        a:hover{color: gray;}
+        a:active{color: gainsboro;}
+
+        header{width: 100%; height: 180px; margin: 0 auto; background-color: black;}
+        #headbox{width: 1100px; height: 180px; margin: 0 auto; }
+        #logo img{width: 320px; height: 50px; float: left; margin: 30px 0 0 30px; }
+        #login{width: 220px; height: 50px; float: right; margin: 20px 0 0 0px; }
+        #login input:focus{font-size: 120%;}
+        #login span{color: white;}
+        input[type="submit"]{background-color: white; border-radius: 8px;}
+        input[type="reset"]{background-color: white; border-radius: 8px;}
+        nav{width: 1100px; height: 70px; margin: 30px 0 0 0px; background-color:black; display: inline-block;} 
+        nav li{float: left; margin: 10px 60px 0 0px;}
+        nav li a{ font-size: 30px; color: white; text-decoration: none;}
+        nav li a:hover{color:gainsboro;}
+        
+        
+        #s1 img{width: 100%; height: 670px; margin: 0 auto; background-color: blanchedalmond; transform: scale(1.0); }
+        #s1 img:hover{opacity: 0; transform: scale(1.2) rotate(20deg); transition: 2s; border-radius: 200px; }
+        #s1 img:active{transform: scale(0.5); transition: 1s;}
+
+
+        .c1{width: 1100px; height: 300px; margin: 0 auto; }
+        .c1 img{float: left; width: 330px; height: 250px; margin: 20px 20px 0 0px; }
+        .c1 img:active{transform: scale(0.5); transition: 0.1s;}
+        
+        
+        #s2 img{width: 100%; height: 520px; margin: 0 auto; background-color: cornsilk; transform: scale(1);  }
+        #s2 img:hover{transform: scale(0.5); transition: 2s; border-radius: 200px;}
+        #s2 img:active{transform: scale(1); transition: 1s;}
+
+        .c2{width: 1100px; height: 960px; margin: 0 auto; }
+        .c2 article:active{transform: scale(0.9); transition: 0.1s;}
+        h1{font-size: 48px; text-align: center;}
+        
+        .c2 article img{text-align: center;  float: left; }
+        .c2 span{font-size: 18px; }
+        #icon{width:250px; height: 400px; float: left; margin: 10px; text-align: center;}
+
+        #video{width: 1100px; height: 510px; margin: 0 auto;}
+        #video iframe{margin: 0 100px 0 100px; border-radius: 50px;}
+        
+        .c3{position: relative; width: 1100px; height: 420px; margin: 0 auto; background-image: url(img/section/bg1.jpg) ; }
+        .c3 article{width: 300px; height: 300px; margin: 30px 5px 30px 5px; display: inline-block;}
+        .c3 article img{width: 100%; height: 100%;}
+        .c3 #icon2{position: absolute; top: 0; left: 0;} 
+        .c3 #text2{position: absolute; top: 150px; left: 80px; font-size: 40px;}
+        .c3 #icon3{position: absolute; top: 0; left: 330px;} 
+        .c3 #text3{position: absolute; top: 180px; left: 80px; font-size: 40px;}
+        .c3 #icon4{position: absolute; top: 0; left: 660px;} 
+        .c3 #text4{position: absolute; top: 160px; left: 40px; font-size: 40px;}
+
+        .c4{width: 1100px; height: 720px; margin: 0 auto; }
+        h4{font-size: 24px; text-align: center;}
+        .c4 div{position: relative;}
+        .c4 img:active{transform: scale(0.8); transition: 0.1s;}
+        #a1{float: left; margin: 0px; position: absolute; top: 0; left: 0; z-index: 3;}
+        #a2{float: left; margin: 0px; position: absolute; top: 0px; left: 355px;z-index: 2;}
+        #a3{float: left; margin: 0px; position: absolute; top: 285px; left: 350px;z-index: 1;}
+
+        .c5{width: 1100px; height: 550px; margin: 0 auto; }
+        .c5 #c51{float: left; margin: 0 10px 20px 10px;  position: relative;  }
+        .c5 #c51:active{transform: scale(0.9); transition: 0.1s;}
+        .c5 span{font-size: 24px;}
+        .c5 div #text7{position: absolute; top: 280px; left: 70px; }
+        .c5 div #text8{position: absolute; top: 290px; left: 70px; }
+        .c5 div #text9{position: absolute; top: 290px; left: 70px; }
+
+        #s3{ width: 100%; height: 290px; margin: 0 auto ;  }
+        #s3 img{width: 50%; height: 221px; float: left; margin: 65px 0 0 0px;}
+
+
+        footer{width: 100%; height: 420px; margin: 0 auto; background-color: black;}
+        footer h4{color: white;}
+        footer li{text-align: center; font-size: large;}
+        footer li a{text-decoration: none; color: white;}
+        footer li a:hover{color:rgb(212, 204, 204);}
+        footer li a:active{color: blanchedalmond;}
+        
+        #footer{width: 1100px; height: 420px; margin: 0 auto; }
+        #footer1{width: 300px; height: 300px; margin: 20px;  float: left;}
+        
+        
+     </style>
+
+</head>
+<body>
+    
+    <header>
+        <div id="headbox">
+            <div id="logo"><a href="index.html"><img src="img/header/로고글씨.png" alt="로고"></a></div>
+            <form action="#.php">
+            <div id="login">
+                 <span>ID: </span><input type="text" value="" name="name"  required placeholder="ID"><br>
+                 <span>PW:</span><input type="password" value="" name="password"  required placeholder="password"><br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="submit" value="확인">
+                <input type="reset" value="삭제">
+
+
+            </div>
+            </form>
+            
+              
+            
+            <nav>
+                    
+                <ul>
+                <li class="text "><a href="sub진.html">#Guitar</a></li>
+                <li class="text "><a href="sub진.html">#Bass</a></li>
+                <li class="text "><a href="sub진.html">#Drum</a></li>
+                <li class="text "><a href="sub진.html">#Piano</a></li>
+                <li class="text "><a href="sub진.html">#Acustic</a></li>
+                <li class="text "><a href="sub진.html">#ect.</a></li>
+                </ul>
+        
+        </nav>
+        
+
+        </div>
+
+    </header>
+
+    <div id="s1"><a href="sub진.html"><img src="img/section/slider-2.jpg" alt="슬라이더1" class="a"></a></div>
+    
+
+    <section class="c1">
+        <a href="sub진.html"><img src="img/section/3.png" class="a" alt="3"></a>
+        <a href="sub진.html"><img src="img/section/2.png" class="a" alt="2"></a>
+        <a href="sub진.html"><img src="img/section/1.png" class="a" alt="1"></a>
+    </section>
+
+    <div id="s2"><a href="sub진.html"><img src="img/section/slider-1-1.jpg" class="a" alt="슬라이더2"></a></div>
+
+    <section class="c2">
+        <h1>#Best products</h1>
+        <div id="icon">
+        <article><a href="sub진.html"><img src="img/section/11.png" class="a" alt="베이스1"><span class="b"><br>SMD200D<BR>299,900WON</span></a></article>
+        </div>
+        <div id="icon">
+        <article><a href="sub진.html"><img src="img/section/12.png" class=" a soldout " alt="베이스2"><span class="b"><br>SMD360A<BR>199,900WON</span></a></article>
+        </div>
+        <div id="icon">
+        <article><a href="sub진.html"><img src="img/section/13.png" class="a" alt="베이스3"><span class="b"><br>SMR230D<BR>399,900WON</span></a></article>
+        </div>
+        <div id="icon">    
+        <article><a href="sub진.html"><img src="img/section/14.png" class="a" alt="베이스4"><span class="b"><br>ARD280V<BR>299,900WON</span></a></article>
+        </div id="icon">
+        <div id="icon">
+        <article><a href="sub진.html"><img src="img/section/15.png" class="a soldout" alt="베이스5"><span class="b"><br>SRD200D<BR>359,900WON</span></a></article>
+        </div>
+        <div id="icon">
+        <article><a href="sub진.html"><img src="img/section/16.png" class="a" alt="베이스6"><span class="b"><br>ARA540D<BR>199,900WON</span></a></article>
+        </div>
+        <div id="icon">    
+        <article><a href="sub진.html"><img src="img/section/17.png" class="a" alt="베이스7"><span class="b"><br>SMD200A<BR>399,900WON</span></a></article>
+        </div>
+        <div id="icon">    
+        <article><a href="sub진.html"><img src="img/section/18.png" class="a soldout" alt="베이스8"><span class="b"><br>SMO380D<BR>299,900WON</span></a></article>
+        </div>
+    </section>
+
+    <div id="video">
+
+        <iframe width="895" height="503" src="https://www.youtube.com/embed/p6fJX-yDRJw" title="YouTube video player" 
+        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen></iframe> 
+
+    </div>
+
+
+    <section class="c3">
+        <a href="sub진.html"><div>
+            <div id="icon2">
+                <article><img src="img/붙히기/icon1.png" class="a" alt="전화번호"></article>
+             </div>
+             <div id="text2" >
+                <span class="b">#Phone<br>number</span>
+
+             </div></a>
+
+            
+        </div>
+        <a href="sub진.html"><div id="icon3">
+        <article ><img src="img/붙히기/icon2.png" class="a" alt="Q&A"></article>
+        <div id="text3" >
+                <span class="b">#Q & A</span>
+
+             </div></a>
+
+        </div>
+        <a href="sub진.html"><div id="icon4">
+        <article><img src="img/붙히기/icon3.png" class="a" alt="insta"></article>
+        <div id="text4" >
+                <span class="b">#Instagram<br>#Review</span>
+
+             </div></a>
+
+        </div>
+    </section>
+
+    <section class="c4">
+        <h4>#Feeling by Acustic</h4>
+        
+        <div>
+        <article id="a1"><a href="sub진.html"><img src="img/붙히기/1.png" class="a" alt="1"></a></article>
+        
+        <article id="a2"><a href="sub진.html"><img src="img/붙히기/2.png" class="a" alt="2"></a></article>
+        
+        <article id="a3"><a href="sub진.html"><img src="img/붙히기/3.png" class="a" alt="3"></a></article>
+        
+        </div>
+    </section>
+
+    <section class="c5">
+        <h4>#Designed Instrument</h4>
+        
+        <a href="sub진.html"><div id="c51">
+        <article><img src="img/붙히기/4.png" class="a" alt="4"></article>
+            
+            <div id="text7">
+            <span class="b">Dynamic<br>microphone X4<br>155,000WON</span>    
+            
+            </div>
+        </div></a>
+        
+        <a href="sub진.html"><div id= "c51">
+        <article><img src="img/붙히기/5.png" class="a" alt="5"></article>
+        
+        <div id="text8">
+            <span class="b">SMD325D<br>299,000WON</span>    
+            
+            </div>
+        </div></a>
+        
+        <a href="sub진.html"><div id="c51">
+        <article><img src="img/붙히기/6.png" class="a" alt="6"></article>
+        
+        <div id="text9">
+            <span class="b">GRAND PIANO<br>1,950,000WON</span>    
+            
+            </div>
+        </div></a>
+    </section>
+
+    <div id="s3">
+        <article><a href="sub진.html"><img src="img/footer/f2.png" class="a c" alt="f2"></a></article>
+        <article><a href="sub진.html"><img src="img/footer/f1.png" class="a c" alt="f1"></a></article>
+    </div>
+
+    <footer>
+        <div id="footer">
+            <div id="footer1">
+            <H4>#ABOUT US</H4>    
+            <ul>
+                <li class="text "><a href="sub진.html">#sharp</a></li><br><br>
+                <li class="text "><a href="sub진.html">#대표: Bae</a></li><br><br>
+                <li class="text "><a href="sub진.html">#개인정보관리자: Bae</a></li>
+            </ul></div>
+            <div id="footer1">
+                <H4>#OUR STORY</H4>    
+            <ul>
+                <li class="text "><a href="sub진.html">#공지사항</a></li><br><br>
+                <li class="text "><a href="sub진.html">#이벤트</a></li><br><br>
+                <li class="text "><a href="sub진.html">#상품문의</a></li>
+            </ul>
+            </div>
+            <div id="footer1">
+                <H4>#MY info</H4>    
+            <ul>
+                <li class="text "><a href="sub진.html">#장바구니</a></li><br><br>
+                <li class="text "><a href="sub진.html">#찜한상품</a></li><br><br>
+                <li class="text "><a href="sub진.html">#주문조회</a></li>
+            </ul>
+            </div>
+        </div>
+    </footer>
+
+
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+
+    <style>
+        body{font-family: "Viner Hand ITC"; margin: 0; padding: 0; background-color: whitesmoke;}
+        ul,li,ol{margin: 0; padding: 0; list-style-type: none;}
+
+        
+        
+        .a:hover{cursor:pointer; box-shadow: 8px 8px 8px 8px rgba(0, 0, 0, 0.2);  transition: 0.3s;}
+        .b:hover{text-shadow: 5px 5px 5px rgb(112, 110, 110); }
+        .c:active{transform: scale(0.8); transition: 0.1s;}
+        .soldout:hover{content: url(img/section/soldout.jpg) ; width: 260px; height: 330px;  }
+
+        .text:hover{text-shadow: 10px 10px 10px rgb(255, 255, 255); transform: scale(1.2); }
+        .text:active{transform: scale(0.8); transition: 0.1s;}
+        
+
+        a{color:black; text-decoration: none;}
+        a:hover{color: gray;}
+        a:active{color: gainsboro;}
+
+        header{width: 100%; height: 180px; margin: 0 auto; background-color: black;}
+        #headbox{width: 1100px; height: 180px; margin: 0 auto; }
+        #logo img{width: 320px; height: 50px; float: left; margin: 30px 0 0 30px; }
+        #login{width: 220px; height: 50px; float: right; margin: 20px 0 0 0px; }
+        #login input:focus{font-size: 120%;}
+        #login span{color: white;}
+        input[type="submit"]{background-color: white; border-radius: 8px;}
+        input[type="reset"]{background-color: white; border-radius: 8px;}
+        nav{width: 1100px; height: 70px; margin: 30px 0 0 0px; background-color:black; display: inline-block;} 
+        nav li{float: left; margin: 10px 60px 0 0px;}
+        nav li a{ font-size: 30px; color: white; text-decoration: none;}
+        nav li a:hover{color:gainsboro;}
+        
+        
+        #s1 img{width: 100%; height: 670px; margin: 0 auto; background-color: blanchedalmond; transform: scale(1.0); }
+        .c1{width: 1100px; height: 300px; margin: 0 auto; }
+        #s2 img{width: 100%; height: 520px; margin: 0 auto; background-color: cornsilk; transform: scale(1);  }
+        .c2{width: 1100px; height: 960px; margin: 0 auto; }
+       #video{width: 1100px; height: 510px; margin: 0 auto;}
+        .c3{position: relative; width: 1100px; height: 420px; margin: 0 auto; }
+        .c4{width: 1100px; height: 720px; margin: 0 auto; }
+        .c5{width: 1100px; height: 550px; margin: 0 auto; }
+        #s3{ width: 100%; height: 290px; margin: 0 auto ;  }
+        #s3 img{width: 50%; height: 221px; float: left; margin: 70px 0 0 0px;}
+        footer{width: 100%; height: 420px; margin: 0 auto; background-color: black;}
+        footer h4{color: white;}
+        footer li{text-align: center; font-size: large;}
+        footer li a{text-decoration: none; color: white;}
+        footer li a:hover{color:rgb(212, 204, 204);}
+        footer li a:active{color: blanchedalmond;}
+        #footer{width: 1100px; height: 420px; margin: 0 auto; }
+        #footer1{width: 300px; height: 300px; margin: 20px;  float: left;}
+        
+        
+     </style>
+
+</head>
+<body>
+    
+    <header>
+        <div id="headbox">
+            <div id="logo"><a href="#"><img src="img/header/로고글씨.png" alt="로고"></a></div>
+            <form action="#.php">
+            <div id="login">
+                 <span>ID: </span><input type="text" value="" name="name"  required placeholder="ID"><br>
+                 <span>PW:</span><input type="password" value="" name="password"  required placeholder="password"><br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="submit" value="확인">
+                <input type="reset" value="삭제">
+
+
+            </div>
+            </form>
+            
+              
+            
+            <nav>
+                    
+                <ul>
+                <li class="text "><a href="#">#Guitar</a></li>
+                <li class="text "><a href="#">#Bass</a></li>
+                <li class="text "><a href="#">#Drum</a></li>
+                <li class="text "><a href="#">#Piano</a></li>
+                <li class="text "><a href="#">#Acustic</a></li>
+                <li class="text "><a href="#">#ect.</a></li>
+                </ul>
+        
+        </nav>
+        
+
+        </div>
+
+    </header>
+
+    <div id="s1"></div>
+    
+
+    <section class="c1"></section>
+
+    <div id="s2"></div>
+
+    <section class="c2"></section>
+
+    <div id="video"></div>
+
+
+    <section class="c3"></section>
+
+    <section class="c4"></section>
+
+    <section class="c5">
+       
+    </section>
+
+    <div id="s3">
+        <article><a href="#"><img src="img/footer/f2.png" class="a c" alt="f2"></a></article>
+        <article><a href="#"><img src="img/footer/f1.png" class="a c" alt="f1"></a></article>
+    </div>
+
+    <footer>
+        <div id="footer">
+            <div id="footer1">
+            <H4>#ABOUT US</H4>    
+            <ul>
+                <li class="text "><a href="#">#sharp</a></li><br><br>
+                <li class="text "><a href="#">#대표: Bae</a></li><br><br>
+                <li class="text "><a href="#">#개인정보관리자: Bae</a></li>
+            </ul></div>
+            <div id="footer1">
+                <H4>#OUR STORY</H4>    
+            <ul>
+                <li class="text "><a href="#">#공지사항</a></li><br><br>
+                <li class="text "><a href="#">#이벤트</a></li><br><br>
+                <li class="text "><a href="#">#상품문의</a></li>
+            </ul>
+            </div>
+            <div id="footer1">
+                <H4>#MY info</H4>    
+            <ul>
+                <li class="text "><a href="#">#장바구니</a></li><br><br>
+                <li class="text "><a href="#">#찜한상품</a></li><br><br>
+                <li class="text "><a href="#">#주문조회</a></li>
+            </ul>
+            </div>
+        </div>
+    </footer>
+
+
+
+</body>
+</html>
